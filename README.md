@@ -53,6 +53,7 @@ After install:
 ```text
 http://SERVER_PUBLIC_IP/
 ```
+![Dashboard](screenshots/dashboard.png)
 
 ## Useful paths
 
